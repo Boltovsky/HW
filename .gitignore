@@ -1,5 +1,5 @@
 venv
 .vscode
-DZ_files
+DZ_files/
 .env
 __pycache__
